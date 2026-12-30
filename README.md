@@ -16,7 +16,7 @@ glab auth login
 gh auth login
 ```
 
-2. Download the `gitboard` archive for your OS from the [latest release](https://github.com/behaviorengineering/gitboard/releases/latest), unpack it, and put `gitboard` on your `PATH`. (`go install github.com/behaviorengineering/gitboard/cmd/gitboard@vX.Y.Z` also works; `gitboard version` reports the module tag via BuildInfo.)
+2. Download the `gitboard` archive for your OS from the [latest release](https://github.com/xynova-labs/gitboard/releases/latest), unpack it, and put `gitboard` on your `PATH`. (`go install github.com/behaviorengineering/gitboard/cmd/gitboard@vX.Y.Z` also works; `gitboard version` reports the module tag via BuildInfo.)
 
 3. Run:
 
@@ -36,7 +36,7 @@ Each GitHub Release includes notes for what changed since the previous tag.
 brew install gh glab process-compose
 glab auth login
 gh auth login
-git clone https://github.com/behaviorengineering/gitboard.git
+git clone https://github.com/xynova-labs/gitboard.git
 cd gitboard
 go tool task serve
 ```
@@ -118,7 +118,7 @@ projects:
   - id: gitboard
     label: gitboard
     host: github
-    path: behaviorengineering/gitboard
+    path: xynova-labs/gitboard
     local_path: ~/Xynova/ai/gitboard
 ```
 
