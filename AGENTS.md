@@ -55,7 +55,7 @@ MUST NOT overwrite unrelated working-tree changes when adding guidance files.
 
 ## SonarCloud
 
-This repository is scanned by SonarCloud. The SonarCloud organization is `behaviorengineering`. The project key is `behaviorengineering_gitboard`.
+This repository is scanned by SonarCloud. The SonarCloud organization is `xynova-labs`. The project key is `xynova-labs_gitboard`.
 
 SonarCloud uses Autoscan (automatic analysis) on `main` and on pull requests. The quality gate requires new-code security rating A.
 
