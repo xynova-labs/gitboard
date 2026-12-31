@@ -36,44 +36,27 @@ jobs:
           go-version-file: go.mod
           cache: true
 
-      - name: Install forge CLIs
-        run: |
-          set -euo pipefail
-          (type -p wget >/dev/null || (sudo apt-get update && sudo apt-get install -y wget))
-          sudo mkdir -p -m 755 /etc/apt/keyrings
-          out=$(wget -nv -O- https://cli.github.com/packages/githubcli-archive-keyring.gpg)
-          echo "$out" | sudo tee /etc/apt/keyrings/githubcli-archive-keyring.gpg >/dev/null
-          sudo chmod go+r /etc/apt/keyrings/githubcli-archive-keyring.gpg
-          echo "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/githubcli-archive-keyring.gpg] https://cli.github.com/packages stable main" | sudo tee /etc/apt/sources.list.d/github-cli.list >/dev/null
-          sudo apt-get update
-          sudo apt-get install -y gh
-          curl -sSL https://raw.githubusercontent.com/upciti/wakemeops/main/install | sudo sh
-          sudo apt-get install -y glab || true
-          curl -sL https://aka.ms/InstallAzureCLIDeb | sudo bash
-
-      - name: Login forge CLIs
+      # gh and az come with the runner image. glab does not, so install one
+      # release and check it against its published SHA-256 before use.
+      - name: Install glab
         env:
-          GH_TOKEN: ${{ secrets.GITBOARD_LIVE_GH_TOKEN }}
-          GITLAB_TOKEN: ${{ secrets.GITBOARD_LIVE_GITLAB_TOKEN }}
-          AZURE_DEVOPS_EXT_PAT: ${{ secrets.GITBOARD_LIVE_AZURE_PAT }}
+          GLAB_VERSION: 1.141.0
+          GLAB_SHA256: 0147da1669cc0833533cc31d444294a9cac14577637eb181a327383c7a063893
         run: |
           set -euo pipefail
-          if [ -n "${GH_TOKEN:-}" ]; then
-            echo "$GH_TOKEN" | gh auth login --with-token
-          else
-            echo "GH token unset; github live case will skip"
-          fi
-          if [ -n "${GITLAB_TOKEN:-}" ]; then
-            echo "$GITLAB_TOKEN" | glab auth login --stdin --hostname gitlab.com || true
-          else
-            echo "GitLab token unset; gitlab live case will skip"
-          fi
-          if [ -n "${AZURE_DEVOPS_EXT_PAT:-}" ]; then
-            echo "Azure PAT present for az devops"
-          else
-            echo "Azure PAT unset; azuredevops live case will skip"
-          fi
+          archive="$RUNNER_TEMP/glab.tar.gz"
+          curl --proto '=https' --proto-redir '=https' -fsSL -o "$archive" \
+            "https://gitlab.com/gitlab-org/cli/-/releases/v${GLAB_VERSION}/downloads/glab_${GLAB_VERSION}_linux_amd64.tar.gz"
+          echo "${GLAB_SHA256}  ${archive}" | sha256sum --check --strict
+          mkdir -p "$RUNNER_TEMP/glab"
+          tar -xzf "$archive" -C "$RUNNER_TEMP/glab" bin/glab
+          echo "$RUNNER_TEMP/glab/bin" >> "$GITHUB_PATH"
 
+      - name: Show forge CLI versions
+        run: gh --version && glab --version && az version
+
+      # Each CLI reads its token from the environment. A forge without a token
+      # or a project path is skipped by the test.
       - name: Run live conformity
         env:
           GITBOARD_CONFORMITY_LIVE: "1"
@@ -81,6 +64,8 @@ jobs:
           GITBOARD_LIVE_GITLAB_PATH: ${{ inputs.gitlab_path || vars.GITBOARD_LIVE_GITLAB_PATH }}
           GITBOARD_LIVE_AZURE_PATH: ${{ inputs.azure_path || vars.GITBOARD_LIVE_AZURE_PATH }}
           GITBOARD_LIVE_BITBUCKET_PATH: ${{ inputs.bitbucket_path || vars.GITBOARD_LIVE_BITBUCKET_PATH }}
+          GH_TOKEN: ${{ secrets.GITBOARD_LIVE_GH_TOKEN }}
+          GITLAB_TOKEN: ${{ secrets.GITBOARD_LIVE_GITLAB_TOKEN }}
           BITBUCKET_TOKEN: ${{ secrets.GITBOARD_LIVE_BITBUCKET_TOKEN }}
           AZURE_DEVOPS_EXT_PAT: ${{ secrets.GITBOARD_LIVE_AZURE_PAT }}
         run: go tool task conformity-live
