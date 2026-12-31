@@ -18,4 +18,4 @@ Canonical operator skills for this module. Host IDEs discover them via
 | cursor-packs plugin skill `operator-config` | XDG config and secret patterns |
 | [`.cursor/skills/release-gitboard/SKILL.md`](../../.cursor/skills/release-gitboard/SKILL.md) | Tag and GoReleaser release |
 
-MUST NOT re-copy those bodies into `ai-copilots/`. Link and load them when needed.
+MUST NOT re-copy those bodies into `.agents/`. Link and load them when needed.

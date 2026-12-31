@@ -2,7 +2,7 @@
 name: gitboard-docs
 description: >-
   Route Gitboard documentation and AI guidance to the correct home: README
-  pitch, .cursor rules for invariants, ai-copilots skills for operator
+  pitch, .cursor rules for invariants, .agents skills for operator
   procedures, and Taskfile/tests for enforcement. Use when documenting setup,
   architecture, commands, or when asked to add CONTRIBUTING-style guidance.
 ---
@@ -10,12 +10,12 @@ description: >-
 # Gitboard docs
 
 **Moral:** Operational knowledge becomes skills, rules, or executable checks.
-README stays a short human pitch. Agents read `AGENTS.md` and `ai-copilots/`.
+README stays a short human pitch. Agents read `AGENTS.md` and `.agents/`.
 
 ## When to load
 
 - Adding or changing README, architecture notes, setup docs, or contributor guidance
-- Choosing between README, `.cursor/rules/`, `ai-copilots/skills/`, and tests/Make
+- Choosing between README, `.cursor/rules/`, `.agents/skills/`, and tests/Make
 - Fixing stale command or API documentation after a behavior change
 - Reviewing whether a new markdown file should exist at all
 
@@ -25,7 +25,7 @@ README stays a short human pitch. Agents read `AGENTS.md` and `ai-copilots/`.
 |----------------|----------------|
 | Human install + config + commands pitch | [README.md](../../../README.md) |
 | Agent entry + load order | [AGENTS.md](../../../AGENTS.md) |
-| Portable AI operator procedures | `ai-copilots/skills/*/SKILL.md` |
+| Portable AI operator procedures | `.agents/skills/*/SKILL.md` |
 | Durable project invariants (packages, API, board) | `.cursor/rules/*.mdc` (especially `architecture.mdc`) |
 | Shared cross-product practice | cursor-packs Cursor plugin |
 | Repeatable checks | `Taskfile.yml`, Go/JS tests, CI workflows |
@@ -33,7 +33,7 @@ README stays a short human pitch. Agents read `AGENTS.md` and `ai-copilots/`.
 ## Core constraints
 
 **CONSTRAINT:** When documenting how an assistant should operate Gitboard, MUST
-put the procedure in `ai-copilots/skills/` (and link from `AGENTS.md` / skill
+put the procedure in `.agents/skills/` (and link from `AGENTS.md` / skill
 index). MUST NOT grow a long standalone how-to under `docs/` that duplicates a
 skill.
 
@@ -42,7 +42,7 @@ skill.
 
 CORRECT:
 ```text
-Setup steps → ai-copilots/skills/gitboard-setup/SKILL.md
+Setup steps → .agents/skills/gitboard-setup/SKILL.md
 AGENTS.md links to that skill
 README keeps brew + go tool task serve pitch
 ```
@@ -77,10 +77,10 @@ explicit user request.
 
 **CONSTRAINT:** MUST NOT add Gitboard-only operator skills or product brand
 paths into cursor-packs. Pack membership gate: shared practice only. Product
-operator content stays in this module's `ai-copilots/` or host `.cursor/` overlay.
+operator content stays in this module's `.agents/` or host `.cursor/` overlay.
 
 - Enforcement: cursor-packs plugin rule `cursor-packs` three questions
-- Violation: STOP, keep content under `ai-copilots/` or host overlay
+- Violation: STOP, keep content under `.agents/` or host overlay
 
 **CONSTRAINT:** English only in code, identifiers, comments, paths, and docs.
 MUST NOT use the em dash character (U+2014).
@@ -92,9 +92,9 @@ MUST NOT use the em dash character (U+2014).
 
 1. **Classify the request** — pitch vs invariant vs operator procedure vs enforceable check.
 2. **Pick one home** from the placement map. Prefer extending an existing skill/rule over a new file.
-3. **Cross-link** — `AGENTS.md` and `ai-copilots/skills/README.md` for skill load order; README for human commands only.
+3. **Cross-link** — `AGENTS.md` and `.agents/skills/README.md` for skill load order; README for human commands only.
 4. **Verify commands** — run or inspect `go tool task` / CLI usage / architecture API table before documenting them.
-5. **Wire discovery** — if a new `ai-copilots` skill is added, update BOOTSTRAP examples and host symlinks per [BOOTSTRAP.md](../../BOOTSTRAP.md).
+5. **Wire discovery** — if a new skill is added under `.agents/skills`, update BOOTSTRAP examples and host symlinks per [BOOTSTRAP.md](../../BOOTSTRAP.md).
 
 ## Related
 
@@ -118,9 +118,9 @@ MUST NOT use the em dash character (U+2014).
       Fail: STOP, update rule and/or code
 - [ ] **No pack spill:** New Gitboard-only operator content is not in cursor-packs
       Method: path ownership check
-      Pass: under `ai-copilots/` or host overlay
+      Pass: under `.agents/` or host overlay
       Fail: STOP, move out of pack
-- [ ] **Entry links:** New skills appear in `AGENTS.md` and `ai-copilots/skills/README.md`
+- [ ] **Entry links:** New skills appear in `AGENTS.md` and `.agents/skills/README.md`
       Method: open both files
       Pass: links resolve
       Fail: STOP, add index entries
