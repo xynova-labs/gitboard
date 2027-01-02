@@ -6,10 +6,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/behaviorengineering/gitboard/internal/config"
-	"github.com/behaviorengineering/gitboard/pkg/boardconfig"
-	"github.com/behaviorengineering/gitboard/pkg/gberr"
-	"github.com/behaviorengineering/gitboard/pkg/remotegit"
+	"github.com/xynova-labs/gitboard/internal/config"
+	"github.com/xynova-labs/gitboard/pkg/boardconfig"
+	"github.com/xynova-labs/gitboard/pkg/gberr"
+	"github.com/xynova-labs/gitboard/pkg/remotegit"
 )
 
 func TestConfigLiveReloadsProjectsAndClearsCache(t *testing.T) {

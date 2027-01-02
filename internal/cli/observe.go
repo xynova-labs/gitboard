@@ -11,9 +11,9 @@ import (
 	ollyhttp "github.com/behaviorengineering/olly/pkg/http"
 	"github.com/behaviorengineering/olly/pkg/olly"
 
-	"github.com/behaviorengineering/gitboard/internal/config"
-	"github.com/behaviorengineering/gitboard/internal/observability"
-	"github.com/behaviorengineering/gitboard/pkg/boardconfig"
+	"github.com/xynova-labs/gitboard/internal/config"
+	"github.com/xynova-labs/gitboard/internal/observability"
+	"github.com/xynova-labs/gitboard/pkg/boardconfig"
 )
 
 // observabilityFlushBudget bounds the trace flush on exit.

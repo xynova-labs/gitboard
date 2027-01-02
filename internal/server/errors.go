@@ -6,9 +6,9 @@ import (
 	"net/http"
 	"sort"
 
-	"github.com/behaviorengineering/gitboard/internal/observability"
-	"github.com/behaviorengineering/gitboard/pkg/dashboard"
-	"github.com/behaviorengineering/gitboard/pkg/gberr"
+	"github.com/xynova-labs/gitboard/internal/observability"
+	"github.com/xynova-labs/gitboard/pkg/dashboard"
+	"github.com/xynova-labs/gitboard/pkg/gberr"
 )
 
 // errorCodeHeader carries the gberr.Code of a failed request so clients can

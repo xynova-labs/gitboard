@@ -21,8 +21,8 @@ import (
 	"go.opentelemetry.io/otel/codes"
 	"go.opentelemetry.io/otel/trace"
 
-	"github.com/behaviorengineering/gitboard/pkg/cliexec"
-	"github.com/behaviorengineering/gitboard/pkg/gberr"
+	"github.com/xynova-labs/gitboard/pkg/cliexec"
+	"github.com/xynova-labs/gitboard/pkg/gberr"
 )
 
 // Forge REST API resilience. Retries cover 429 and 5xx responses and

@@ -11,13 +11,13 @@ import (
 	ollycli "github.com/behaviorengineering/olly/pkg/cli"
 	"github.com/spf13/cobra"
 
-	"github.com/behaviorengineering/gitboard/internal/cli/syncprompt"
-	"github.com/behaviorengineering/gitboard/internal/config"
-	"github.com/behaviorengineering/gitboard/internal/observability"
-	"github.com/behaviorengineering/gitboard/pkg/boardconfig"
-	"github.com/behaviorengineering/gitboard/pkg/dashboard"
-	"github.com/behaviorengineering/gitboard/pkg/gberr"
-	"github.com/behaviorengineering/gitboard/pkg/projectsync"
+	"github.com/xynova-labs/gitboard/internal/cli/syncprompt"
+	"github.com/xynova-labs/gitboard/internal/config"
+	"github.com/xynova-labs/gitboard/internal/observability"
+	"github.com/xynova-labs/gitboard/pkg/boardconfig"
+	"github.com/xynova-labs/gitboard/pkg/dashboard"
+	"github.com/xynova-labs/gitboard/pkg/gberr"
+	"github.com/xynova-labs/gitboard/pkg/projectsync"
 )
 
 // syncBudget bounds forge discovery for one sync run.

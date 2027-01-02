@@ -4,7 +4,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/behaviorengineering/gitboard/pkg/board"
+	"github.com/xynova-labs/gitboard/pkg/board"
 )
 
 // Reasons a branch may not be deleted. They are client-safe.

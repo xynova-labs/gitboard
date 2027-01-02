@@ -6,7 +6,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/behaviorengineering/gitboard/pkg/boardconfig"
+	"github.com/xynova-labs/gitboard/pkg/boardconfig"
 )
 
 const (

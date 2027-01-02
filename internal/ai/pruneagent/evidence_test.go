@@ -7,9 +7,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/behaviorengineering/gitboard/pkg/gberr"
-	"github.com/behaviorengineering/gitboard/pkg/localgit"
-	"github.com/behaviorengineering/gitboard/pkg/remotegit/remotegittest"
+	"github.com/xynova-labs/gitboard/pkg/gberr"
+	"github.com/xynova-labs/gitboard/pkg/localgit"
+	"github.com/xynova-labs/gitboard/pkg/remotegit/remotegittest"
 )
 
 var errGitLog = errors.New("git log: fatal: /home/me/repo: unable to read index")

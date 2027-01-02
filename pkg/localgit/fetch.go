@@ -10,7 +10,7 @@ import (
 
 	"golang.org/x/sync/singleflight"
 
-	"github.com/behaviorengineering/gitboard/pkg/clock"
+	"github.com/xynova-labs/gitboard/pkg/clock"
 )
 
 // OriginFetchCache TTL-gates full origin fetches by common git dir and records

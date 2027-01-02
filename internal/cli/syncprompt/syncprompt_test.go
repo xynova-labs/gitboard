@@ -11,9 +11,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/behaviorengineering/gitboard/internal/cli/syncprompt"
-	"github.com/behaviorengineering/gitboard/pkg/boardconfig"
-	"github.com/behaviorengineering/gitboard/pkg/projectsync"
+	"github.com/xynova-labs/gitboard/internal/cli/syncprompt"
+	"github.com/xynova-labs/gitboard/pkg/boardconfig"
+	"github.com/xynova-labs/gitboard/pkg/projectsync"
 )
 
 // PromptSyncSources stays GitHub + GitLab only; Azure/Bitbucket use config/API.

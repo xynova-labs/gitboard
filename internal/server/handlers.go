@@ -8,13 +8,13 @@ import (
 	ollyerrors "github.com/behaviorengineering/olly/pkg/errors"
 	"go.opentelemetry.io/otel"
 
-	"github.com/behaviorengineering/gitboard/internal/ai/pruneagent"
-	"github.com/behaviorengineering/gitboard/internal/ai/triage"
-	"github.com/behaviorengineering/gitboard/internal/server/timing"
-	"github.com/behaviorengineering/gitboard/pkg/board"
-	"github.com/behaviorengineering/gitboard/pkg/dashboard"
-	"github.com/behaviorengineering/gitboard/pkg/gberr"
-	"github.com/behaviorengineering/gitboard/pkg/localgit"
+	"github.com/xynova-labs/gitboard/internal/ai/pruneagent"
+	"github.com/xynova-labs/gitboard/internal/ai/triage"
+	"github.com/xynova-labs/gitboard/internal/server/timing"
+	"github.com/xynova-labs/gitboard/pkg/board"
+	"github.com/xynova-labs/gitboard/pkg/dashboard"
+	"github.com/xynova-labs/gitboard/pkg/gberr"
+	"github.com/xynova-labs/gitboard/pkg/localgit"
 )
 
 func (a *api) health(w http.ResponseWriter, r *http.Request) {

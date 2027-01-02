@@ -3,8 +3,8 @@ package server
 import (
 	"fmt"
 
-	"github.com/behaviorengineering/gitboard/internal/observability"
-	"github.com/behaviorengineering/gitboard/pkg/board"
+	"github.com/xynova-labs/gitboard/internal/observability"
+	"github.com/xynova-labs/gitboard/pkg/board"
 )
 
 // Display text the UI shows in place of raw error detail on a remote server.

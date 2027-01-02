@@ -6,9 +6,9 @@ import (
 	"net/http"
 	"sync"
 
-	"github.com/behaviorengineering/gitboard/pkg/board"
-	"github.com/behaviorengineering/gitboard/pkg/dashboard"
-	"github.com/behaviorengineering/gitboard/pkg/gberr"
+	"github.com/xynova-labs/gitboard/pkg/board"
+	"github.com/xynova-labs/gitboard/pkg/dashboard"
+	"github.com/xynova-labs/gitboard/pkg/gberr"
 )
 
 // dashboardStream emits NDJSON: shell stubs, then each project as it

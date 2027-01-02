@@ -13,8 +13,8 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/behaviorengineering/gitboard/internal/config"
-	"github.com/behaviorengineering/gitboard/pkg/boardconfig"
+	"github.com/xynova-labs/gitboard/internal/config"
+	"github.com/xynova-labs/gitboard/pkg/boardconfig"
 
 	ollyerrors "github.com/behaviorengineering/olly/pkg/errors"
 	"go.opentelemetry.io/otel"

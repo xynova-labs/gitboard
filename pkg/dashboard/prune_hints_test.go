@@ -3,7 +3,7 @@ package dashboard
 import (
 	"testing"
 
-	"github.com/behaviorengineering/gitboard/pkg/board"
+	"github.com/xynova-labs/gitboard/pkg/board"
 )
 
 func TestEnrichPruneHintsSafeAndLikely(t *testing.T) {

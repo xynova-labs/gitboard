@@ -10,8 +10,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/behaviorengineering/gitboard/pkg/cliexec"
-	"github.com/behaviorengineering/gitboard/pkg/localgit"
+	"github.com/xynova-labs/gitboard/pkg/cliexec"
+	"github.com/xynova-labs/gitboard/pkg/localgit"
 )
 
 func TestPullFFOnlyCheckedOut(t *testing.T) {

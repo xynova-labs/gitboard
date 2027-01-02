@@ -3,8 +3,8 @@ package remotegit
 import (
 	"strings"
 
-	"github.com/behaviorengineering/gitboard/pkg/board"
-	"github.com/behaviorengineering/gitboard/pkg/boardconfig"
+	"github.com/xynova-labs/gitboard/pkg/board"
+	"github.com/xynova-labs/gitboard/pkg/boardconfig"
 )
 
 // BaseSummary returns the identity fields of a project row (id, label, host,

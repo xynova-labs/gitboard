@@ -5,9 +5,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/behaviorengineering/gitboard/pkg/board"
-	"github.com/behaviorengineering/gitboard/pkg/clock"
-	"github.com/behaviorengineering/gitboard/pkg/gberr"
+	"github.com/xynova-labs/gitboard/pkg/board"
+	"github.com/xynova-labs/gitboard/pkg/clock"
+	"github.com/xynova-labs/gitboard/pkg/gberr"
 )
 
 // staleAfter is how long without updates before a branch is marked stale.

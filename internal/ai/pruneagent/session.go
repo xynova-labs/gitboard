@@ -10,7 +10,7 @@ import (
 
 	"github.com/behaviorengineering/strop/agentsession"
 
-	"github.com/behaviorengineering/gitboard/pkg/gberr"
+	"github.com/xynova-labs/gitboard/pkg/gberr"
 )
 
 // ErrSessionNotFound means no stored session or session file has the

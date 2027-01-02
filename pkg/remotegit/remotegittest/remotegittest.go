@@ -11,7 +11,7 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/behaviorengineering/gitboard/pkg/cliexec"
+	"github.com/xynova-labs/gitboard/pkg/cliexec"
 )
 
 // FakeExec returns canned CLI output matched by argv substrings (longest match wins).

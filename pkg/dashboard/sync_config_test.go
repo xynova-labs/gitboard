@@ -3,9 +3,9 @@ package dashboard
 import (
 	"testing"
 
-	"github.com/behaviorengineering/gitboard/pkg/boardconfig"
-	"github.com/behaviorengineering/gitboard/pkg/gberr"
-	"github.com/behaviorengineering/gitboard/pkg/projectsync"
+	"github.com/xynova-labs/gitboard/pkg/boardconfig"
+	"github.com/xynova-labs/gitboard/pkg/gberr"
+	"github.com/xynova-labs/gitboard/pkg/projectsync"
 )
 
 func TestAddTrackedProjectValidatesHost(t *testing.T) {

@@ -9,8 +9,8 @@ import (
 
 	"github.com/charmbracelet/huh"
 
-	"github.com/behaviorengineering/gitboard/pkg/localgit"
-	"github.com/behaviorengineering/gitboard/pkg/projectsync"
+	"github.com/xynova-labs/gitboard/pkg/localgit"
+	"github.com/xynova-labs/gitboard/pkg/projectsync"
 )
 
 // SelectInteractive runs a TUI multi-select (space toggle, enter confirm).

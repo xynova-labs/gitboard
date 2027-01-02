@@ -6,7 +6,7 @@ import (
 	"strings"
 	"text/template"
 
-	"github.com/behaviorengineering/gitboard/internal/ai/llm"
+	"github.com/xynova-labs/gitboard/internal/ai/llm"
 
 	ollyerrors "github.com/behaviorengineering/olly/pkg/errors"
 	"go.opentelemetry.io/otel"

@@ -10,12 +10,12 @@ import (
 	"strings"
 	"time"
 
-	"github.com/behaviorengineering/gitboard/internal/ai/llm"
-	"github.com/behaviorengineering/gitboard/pkg/cliexec"
-	"github.com/behaviorengineering/gitboard/pkg/clock"
-	"github.com/behaviorengineering/gitboard/pkg/gberr"
-	"github.com/behaviorengineering/gitboard/pkg/localgit"
 	"github.com/behaviorengineering/strop/agentsession"
+	"github.com/xynova-labs/gitboard/internal/ai/llm"
+	"github.com/xynova-labs/gitboard/pkg/cliexec"
+	"github.com/xynova-labs/gitboard/pkg/clock"
+	"github.com/xynova-labs/gitboard/pkg/gberr"
+	"github.com/xynova-labs/gitboard/pkg/localgit"
 )
 
 const (

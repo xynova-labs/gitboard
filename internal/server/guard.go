@@ -9,7 +9,7 @@ import (
 	"os"
 	"strings"
 
-	"github.com/behaviorengineering/gitboard/internal/observability"
+	"github.com/xynova-labs/gitboard/internal/observability"
 )
 
 // TokenHeader carries the per-launch API token on mutating requests.

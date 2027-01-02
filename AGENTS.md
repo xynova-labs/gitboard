@@ -43,7 +43,7 @@ Skills live in `.agents/skills/`. Cursor and Codex read that folder themselves, 
 
 Resolve the module root when this library is only a Go dependency:
 
-`go list -m -f '{{.Dir}}' github.com/behaviorengineering/gitboard`
+`go list -m -f '{{.Dir}}' github.com/xynova-labs/gitboard`
 
 MUST keep host links pointing at this module's `.agents/` tree.
 MUST NOT copy skill bodies into the host unless links fail and the user approves.

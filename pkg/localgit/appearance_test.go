@@ -3,7 +3,7 @@ package localgit
 import (
 	"testing"
 
-	"github.com/behaviorengineering/gitboard/pkg/board"
+	"github.com/xynova-labs/gitboard/pkg/board"
 )
 
 func TestPickPrimaryPrefersExplicitThenStandalone(t *testing.T) {
