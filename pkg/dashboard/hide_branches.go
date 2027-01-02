@@ -4,8 +4,8 @@ import (
 	"path"
 	"strings"
 
-	"github.com/behaviorengineering/gitboard/pkg/board"
-	"github.com/behaviorengineering/gitboard/pkg/boardconfig"
+	"github.com/xynova-labs/gitboard/pkg/board"
+	"github.com/xynova-labs/gitboard/pkg/boardconfig"
 )
 
 // filterHiddenBranches drops branches whose names match any path.Match pattern.

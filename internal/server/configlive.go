@@ -7,10 +7,10 @@ import (
 	"sync"
 	"time"
 
-	"github.com/behaviorengineering/gitboard/internal/config"
-	"github.com/behaviorengineering/gitboard/internal/observability"
-	"github.com/behaviorengineering/gitboard/pkg/boardconfig"
-	"github.com/behaviorengineering/gitboard/pkg/gberr"
+	"github.com/xynova-labs/gitboard/internal/config"
+	"github.com/xynova-labs/gitboard/internal/observability"
+	"github.com/xynova-labs/gitboard/pkg/boardconfig"
+	"github.com/xynova-labs/gitboard/pkg/gberr"
 )
 
 // configLive reloads config from disk when the file mtime advances.

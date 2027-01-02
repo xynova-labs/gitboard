@@ -9,7 +9,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/behaviorengineering/gitboard/pkg/cliexec"
+	"github.com/xynova-labs/gitboard/pkg/cliexec"
 )
 
 func TestRemoveSafeCheckoutLinkedWorktree(t *testing.T) {

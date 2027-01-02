@@ -3,12 +3,12 @@ package cli
 import (
 	"time"
 
-	"github.com/behaviorengineering/gitboard/internal/config"
-	"github.com/behaviorengineering/gitboard/pkg/boardconfig"
-	"github.com/behaviorengineering/gitboard/pkg/cliexec"
-	"github.com/behaviorengineering/gitboard/pkg/clock"
-	"github.com/behaviorengineering/gitboard/pkg/dashboard"
-	"github.com/behaviorengineering/gitboard/pkg/gberr"
+	"github.com/xynova-labs/gitboard/internal/config"
+	"github.com/xynova-labs/gitboard/pkg/boardconfig"
+	"github.com/xynova-labs/gitboard/pkg/cliexec"
+	"github.com/xynova-labs/gitboard/pkg/clock"
+	"github.com/xynova-labs/gitboard/pkg/dashboard"
+	"github.com/xynova-labs/gitboard/pkg/gberr"
 )
 
 // cliCallBudget caps one forge or git CLI call made by serve or sync.

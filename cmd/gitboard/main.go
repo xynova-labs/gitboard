@@ -11,7 +11,7 @@ import (
 	"strings"
 	"syscall"
 
-	"github.com/behaviorengineering/gitboard/internal/cli"
+	"github.com/xynova-labs/gitboard/internal/cli"
 )
 
 // version is set by GoReleaser / go tool task build via -ldflags -X main.version=...

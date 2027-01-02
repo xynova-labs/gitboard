@@ -4,7 +4,7 @@ import (
 	"context"
 	"errors"
 
-	"github.com/behaviorengineering/gitboard/pkg/gberr"
+	"github.com/xynova-labs/gitboard/pkg/gberr"
 )
 
 // ErrClientMissing is returned when a forge client method is called on a nil

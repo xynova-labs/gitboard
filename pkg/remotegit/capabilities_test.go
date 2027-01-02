@@ -6,9 +6,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/behaviorengineering/gitboard/pkg/boardconfig"
-	"github.com/behaviorengineering/gitboard/pkg/remotegit"
-	"github.com/behaviorengineering/gitboard/pkg/remotegit/remotegittest"
+	"github.com/xynova-labs/gitboard/pkg/boardconfig"
+	"github.com/xynova-labs/gitboard/pkg/remotegit"
+	"github.com/xynova-labs/gitboard/pkg/remotegit/remotegittest"
 )
 
 func TestHostCapabilitiesFailedJobsMatrix(t *testing.T) {

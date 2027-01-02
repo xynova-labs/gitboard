@@ -5,10 +5,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/behaviorengineering/gitboard/pkg/board"
-	"github.com/behaviorengineering/gitboard/pkg/boardconfig"
-	"github.com/behaviorengineering/gitboard/pkg/localgit"
-	"github.com/behaviorengineering/gitboard/pkg/remotegit"
+	"github.com/xynova-labs/gitboard/pkg/board"
+	"github.com/xynova-labs/gitboard/pkg/boardconfig"
+	"github.com/xynova-labs/gitboard/pkg/localgit"
+	"github.com/xynova-labs/gitboard/pkg/remotegit"
 )
 
 // InvalidateProject drops forge TTL state for one tracked project. The key is

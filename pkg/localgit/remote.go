@@ -4,7 +4,7 @@ import (
 	"net/url"
 	"strings"
 
-	"github.com/behaviorengineering/gitboard/pkg/boardconfig"
+	"github.com/xynova-labs/gitboard/pkg/boardconfig"
 )
 
 // RemoteRef is a forge identity parsed from a git remote URL.

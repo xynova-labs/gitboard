@@ -12,16 +12,16 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/behaviorengineering/gitboard/internal/ai/llm"
-	"github.com/behaviorengineering/gitboard/internal/ai/pruneagent"
-	"github.com/behaviorengineering/gitboard/internal/ai/triage"
-	"github.com/behaviorengineering/gitboard/internal/observability"
-	"github.com/behaviorengineering/gitboard/internal/server"
-	"github.com/behaviorengineering/gitboard/pkg/board"
-	"github.com/behaviorengineering/gitboard/pkg/boardconfig"
-	"github.com/behaviorengineering/gitboard/pkg/cliexec"
-	"github.com/behaviorengineering/gitboard/pkg/dashboard"
-	"github.com/behaviorengineering/gitboard/pkg/localgit"
+	"github.com/xynova-labs/gitboard/internal/ai/llm"
+	"github.com/xynova-labs/gitboard/internal/ai/pruneagent"
+	"github.com/xynova-labs/gitboard/internal/ai/triage"
+	"github.com/xynova-labs/gitboard/internal/observability"
+	"github.com/xynova-labs/gitboard/internal/server"
+	"github.com/xynova-labs/gitboard/pkg/board"
+	"github.com/xynova-labs/gitboard/pkg/boardconfig"
+	"github.com/xynova-labs/gitboard/pkg/cliexec"
+	"github.com/xynova-labs/gitboard/pkg/dashboard"
+	"github.com/xynova-labs/gitboard/pkg/localgit"
 )
 
 type fakeExec struct {

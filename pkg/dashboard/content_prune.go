@@ -4,7 +4,7 @@ import (
 	"context"
 	"strings"
 
-	"github.com/behaviorengineering/gitboard/pkg/board"
+	"github.com/xynova-labs/gitboard/pkg/board"
 )
 
 // annotateContentOnDefault sets LocalWorktree.ContentOnDefault for every

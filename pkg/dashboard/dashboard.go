@@ -10,12 +10,12 @@ import (
 	"sync"
 	"time"
 
-	"github.com/behaviorengineering/gitboard/pkg/board"
-	"github.com/behaviorengineering/gitboard/pkg/boardconfig"
-	"github.com/behaviorengineering/gitboard/pkg/cliexec"
-	"github.com/behaviorengineering/gitboard/pkg/clock"
-	"github.com/behaviorengineering/gitboard/pkg/localgit"
-	"github.com/behaviorengineering/gitboard/pkg/remotegit"
+	"github.com/xynova-labs/gitboard/pkg/board"
+	"github.com/xynova-labs/gitboard/pkg/boardconfig"
+	"github.com/xynova-labs/gitboard/pkg/cliexec"
+	"github.com/xynova-labs/gitboard/pkg/clock"
+	"github.com/xynova-labs/gitboard/pkg/localgit"
+	"github.com/xynova-labs/gitboard/pkg/remotegit"
 )
 
 // Service aggregates project rows via forge CLIs and optional local git.

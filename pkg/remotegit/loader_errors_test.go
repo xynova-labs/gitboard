@@ -8,10 +8,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/behaviorengineering/gitboard/pkg/board"
-	"github.com/behaviorengineering/gitboard/pkg/boardconfig"
-	"github.com/behaviorengineering/gitboard/pkg/gberr"
-	"github.com/behaviorengineering/gitboard/pkg/remotegit/remotegittest"
+	"github.com/xynova-labs/gitboard/pkg/board"
+	"github.com/xynova-labs/gitboard/pkg/boardconfig"
+	"github.com/xynova-labs/gitboard/pkg/gberr"
+	"github.com/xynova-labs/gitboard/pkg/remotegit/remotegittest"
 )
 
 var errForgeDown = errors.New("forge down: stderr detail")

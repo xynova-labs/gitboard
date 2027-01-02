@@ -3,7 +3,7 @@ package dashboard
 import (
 	"errors"
 
-	"github.com/behaviorengineering/gitboard/pkg/gberr"
+	"github.com/xynova-labs/gitboard/pkg/gberr"
 )
 
 // Commands wraps Service for mutating operations: prune, pull, and sync/views config.

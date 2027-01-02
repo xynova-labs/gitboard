@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/behaviorengineering/gitboard/internal/ai/llm"
+	"github.com/xynova-labs/gitboard/internal/ai/llm"
 )
 
 func TestParseAnswer(t *testing.T) {

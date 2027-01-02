@@ -14,7 +14,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/behaviorengineering/gitboard/pkg/cliexec"
+	"github.com/xynova-labs/gitboard/pkg/cliexec"
 )
 
 // Worktree is one checkout linked to a repository (including the main tree).

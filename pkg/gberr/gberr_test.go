@@ -7,7 +7,7 @@ import (
 	"io/fs"
 	"testing"
 
-	"github.com/behaviorengineering/gitboard/pkg/gberr"
+	"github.com/xynova-labs/gitboard/pkg/gberr"
 )
 
 func TestWrapKeepsChainAndCode(t *testing.T) {

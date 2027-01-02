@@ -3,8 +3,8 @@ package dashboard
 import (
 	"context"
 
-	"github.com/behaviorengineering/gitboard/pkg/cliexec"
-	"github.com/behaviorengineering/gitboard/pkg/localgit"
+	"github.com/xynova-labs/gitboard/pkg/cliexec"
+	"github.com/xynova-labs/gitboard/pkg/localgit"
 )
 
 // LocalScanner discovers checkouts under scan roots and reads their status.

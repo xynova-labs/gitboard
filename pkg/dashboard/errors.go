@@ -5,8 +5,8 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/behaviorengineering/gitboard/pkg/gberr"
-	"github.com/behaviorengineering/gitboard/pkg/localgit"
+	"github.com/xynova-labs/gitboard/pkg/gberr"
+	"github.com/xynova-labs/gitboard/pkg/localgit"
 )
 
 // invalid reports bad caller input (gberr.CodeInvalid). msg is client-safe.

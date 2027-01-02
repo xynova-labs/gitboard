@@ -3,7 +3,7 @@ package cli
 import (
 	"github.com/spf13/cobra"
 
-	"github.com/behaviorengineering/gitboard/internal/config"
+	"github.com/xynova-labs/gitboard/internal/config"
 )
 
 func newInitCmd() *cobra.Command {

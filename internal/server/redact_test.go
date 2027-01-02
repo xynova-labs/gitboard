@@ -4,8 +4,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/behaviorengineering/gitboard/internal/observability"
-	"github.com/behaviorengineering/gitboard/pkg/board"
+	"github.com/xynova-labs/gitboard/internal/observability"
+	"github.com/xynova-labs/gitboard/pkg/board"
 )
 
 const leakyText = "git -C /home/me/src/repo fetch: fatal: unable to access 'https://***@github.com/o/r/': 403"

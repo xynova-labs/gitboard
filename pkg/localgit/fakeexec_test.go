@@ -7,7 +7,7 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/behaviorengineering/gitboard/pkg/cliexec"
+	"github.com/xynova-labs/gitboard/pkg/cliexec"
 )
 
 // fakeExec returns canned git output matched by argv substrings (longest match wins).

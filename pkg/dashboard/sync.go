@@ -4,8 +4,8 @@ import (
 	"context"
 	"time"
 
-	"github.com/behaviorengineering/gitboard/pkg/boardconfig"
-	"github.com/behaviorengineering/gitboard/pkg/localgit"
+	"github.com/xynova-labs/gitboard/pkg/boardconfig"
+	"github.com/xynova-labs/gitboard/pkg/localgit"
 )
 
 // SyncInvestigationRequest identifies a mapped checkout and branch to inspect.

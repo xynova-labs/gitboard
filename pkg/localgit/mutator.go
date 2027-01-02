@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"path/filepath"
 
-	"github.com/behaviorengineering/gitboard/pkg/cliexec"
+	"github.com/xynova-labs/gitboard/pkg/cliexec"
 )
 
 // ErrLeaseNotHeld means a Mutator was used without a live MutationLease

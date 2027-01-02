@@ -9,7 +9,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/behaviorengineering/gitboard/pkg/gberr"
+	"github.com/xynova-labs/gitboard/pkg/gberr"
 )
 
 func run(t *testing.T, interactive bool, args ...string) (stdout, stderr string, err error) {

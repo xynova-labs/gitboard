@@ -1,4 +1,4 @@
-module github.com/behaviorengineering/gitboard
+module github.com/xynova-labs/gitboard
 
 go 1.27.0
 

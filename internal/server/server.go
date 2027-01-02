@@ -12,14 +12,14 @@ import (
 
 	ollyhttp "github.com/behaviorengineering/olly/pkg/http"
 
-	"github.com/behaviorengineering/gitboard/internal/ai/pruneagent"
-	"github.com/behaviorengineering/gitboard/internal/ai/triage"
-	"github.com/behaviorengineering/gitboard/internal/config"
-	"github.com/behaviorengineering/gitboard/internal/observability"
-	"github.com/behaviorengineering/gitboard/pkg/board"
-	"github.com/behaviorengineering/gitboard/pkg/boardconfig"
-	"github.com/behaviorengineering/gitboard/pkg/dashboard"
-	"github.com/behaviorengineering/gitboard/pkg/gberr"
+	"github.com/xynova-labs/gitboard/internal/ai/pruneagent"
+	"github.com/xynova-labs/gitboard/internal/ai/triage"
+	"github.com/xynova-labs/gitboard/internal/config"
+	"github.com/xynova-labs/gitboard/internal/observability"
+	"github.com/xynova-labs/gitboard/pkg/board"
+	"github.com/xynova-labs/gitboard/pkg/boardconfig"
+	"github.com/xynova-labs/gitboard/pkg/dashboard"
+	"github.com/xynova-labs/gitboard/pkg/gberr"
 )
 
 //go:embed static/*
